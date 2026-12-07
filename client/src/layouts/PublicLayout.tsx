@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import { Link, Outlet } from "react-router-dom";
 import {
-  Zap,
+   Mail,
   Phone,
   Menu,
   X,
@@ -28,6 +28,8 @@ const PHONE_NUMBER = CLIENT_WHATSAPP_NUMBER
 const WHATSAPP_URL = CLIENT_WHATSAPP_NUMBER
   ? `https://wa.me/${CLIENT_WHATSAPP_NUMBER}`
   : null;
+
+const CLIENT_EMAIL = import.meta.env.VITE_CLIENT_EMAIL || "";
 
 // ======================================================
 // THEME
@@ -627,6 +629,26 @@ export default function PublicLayout() {
                   WhatsApp
                 </a>
               )}
+
+
+              
+{CLIENT_EMAIL && (
+  <a
+    href={`https://mail.google.com/mail/?view=cm&to=${encodeURIComponent(CLIENT_EMAIL)}`}
+    target="_blank"
+    rel="noopener noreferrer"
+    style={footerLink}
+  >
+    <Mail size={15} />
+    {CLIENT_EMAIL}
+  </a>
+)}
+
+            
+
+
+
+
 
               <span style={footerLink}>
                 <MapPin size={15} />
