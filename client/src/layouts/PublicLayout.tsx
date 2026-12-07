@@ -105,7 +105,7 @@ function Brand({
         }}
       >
         <img
-  src="/starvoltlogo.png"
+  src="/starvoltnew.png"
   alt="StarVolt"
   style={{
     width: "100%",
