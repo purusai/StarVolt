@@ -104,7 +104,15 @@ function Brand({
           borderRadius: 9,
         }}
       >
-        <Zap size={21} fill="currentColor" strokeWidth={1.5} />
+        <img
+  src="/starvoltlogo.png"
+  alt="StarVolt"
+  style={{
+    width: "100%",
+    height: "100%",
+    objectFit: "contain",
+  }}
+/>
       </span>
 
       <span
