@@ -37,7 +37,7 @@ const SERVICE_CATALOG = [
     id: "ac",
     name: "Air Conditioner (AC)",
     services: [
-      { name: "Visiting Charges" },
+      { name: "Repair " },
       { name: "AC Jet Service" },
       { name: "AC Foam Jet Service" },
       { name: "AC Installation" },
@@ -48,19 +48,19 @@ const SERVICE_CATALOG = [
   },
   {
     id: "tv",
-    name: "Television (TV)",
+    name: "LED / LCD & Smart TV",
     services: [
-      { name: "TV Checking / Visiting Charge" },
+      { name: "Repair " },
       { name: "TV Installation (up to 42 inch)" },
       { name: "TV Uninstallation (up to 42 inch)" },
-      { name: "Comprehensive TV Services & Diagnostics" },
+      { name: "LED / LCD & Smart TV Services & Diagnostics" },
     ],
   },
   {
     id: "washing-machine",
     name: "Washing Machine",
     services: [
-      { name: "Repair & Visiting Charge" },
+      { name: "Repair " },
       { name: "Installation" },
       { name: "Deep Clean Service" },
     ],
@@ -69,24 +69,25 @@ const SERVICE_CATALOG = [
     id: "refrigerator",
     name: "Refrigerator (Fridge)",
     services: [
+      { name: "Repair " },
       { name: "Single Door Cleaning" },
       { name: "Double Door Cleaning" },
     ],
   },
-  {
-    id: "chimney",
-    name: "Kitchen Chimney",
-    services: [
-      { name: "Repair Visiting Charge" },
-      { name: "Regular Clean" },
-      { name: "Deep Clean" },
-    ],
-  },
+  // {
+  //   id: "chimney",
+  //   name: "Kitchen Chimney",
+  //   services: [
+  //     { name: "Repair Visiting Charge" },
+  //     { name: "Regular Clean" },
+  //     { name: "Deep Clean" },
+  //   ],
+  // },
   {
     id: "geyser",
     name: "Geyser / Water Heater",
     services: [
-      { name: "Repair Check & Visiting Charge" },
+      { name: "Repair" },
       { name: "Deep Clean" },
     ],
   },
@@ -427,7 +428,7 @@ Thank you.
                   </div>
                 )}
 
-                <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
+                {/* <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label htmlFor="applianceBrand" className={labelClass}>
                       Appliance brand
@@ -461,8 +462,8 @@ Thank you.
                       className={inputClass}
                     />
                   </div>
-                </div>
-              </section>
+                </div> */}
+              </section> 
 
               <div className="h-px bg-neutral-100" />
 
