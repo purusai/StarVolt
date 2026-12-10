@@ -8,7 +8,6 @@ import {
   Tv,
   WashingMachine,
   Refrigerator,
-  CookingPot,
   Droplets,
   IndianRupee,
 } from "lucide-react";
@@ -46,34 +45,56 @@ const appliances: Appliance[] = [
     number: "01",
     name: "Air Conditioner",
     shortName: "AC",
-    description: "Complete AC maintenance, installation, cleaning and gas-related services.",
+    description:
+      "Complete AC maintenance, repair, installation, cleaning and gas-related services.",
     icon: Snowflake,
     services: [
+      {
+        name: "AC Repair & Fault Diagnosis",
+        price: "Available",
+        available: true,
+      },
       { name: "Visiting Charges", price: "₹199" },
       { name: "AC Jet Service", price: "₹450" },
       { name: "AC Foam Jet Service", price: "₹550" },
       { name: "AC Installation", price: "₹1,150" },
       { name: "AC Uninstallation", price: "₹500 – ₹1,000" },
-      { name: "Combined Installation & Uninstallation", price: "₹2,000" },
+      {
+        name: "Combined Installation & Uninstallation",
+        price: "₹2,000",
+      },
       {
         name: "Gas Charging & Leakage Testing",
         price: "₹4,000",
         description: "R22 / R32 / R410",
       },
     ],
-    note: "Charges may vary depending on the situation and site accessibility.",
+    note:
+      "Charges may vary depending on the situation and site accessibility.",
   },
   {
     id: "television",
     number: "02",
-    name: "Television",
+    name: "LED / LCD & Smart TV",
     shortName: "TV",
-    description: "TV installation, uninstallation, checking and comprehensive diagnostics.",
+    description:
+      "TV repair, installation, uninstallation, checking and comprehensive diagnostics.",
     icon: Tv,
     services: [
+      {
+        name: "TV Repair & Fault Diagnosis",
+        price: "Available",
+        available: true,
+      },
       { name: "TV Checking / Visiting Charge", price: "₹199" },
-      { name: "TV Installation (up to 42 inch)", price: "₹399 – ₹599" },
-      { name: "TV Uninstallation (up to 42 inch)", price: "₹299 – ₹499" },
+      {
+        name: "TV Installation (up to 42 inch)",
+        price: "₹399 – ₹599",
+      },
+      {
+        name: "TV Uninstallation (up to 42 inch)",
+        price: "₹299 – ₹499",
+      },
       {
         name: "Comprehensive TV Services & Diagnostics",
         price: "Available",
@@ -86,10 +107,16 @@ const appliances: Appliance[] = [
     number: "03",
     name: "Washing Machine",
     shortName: "Washing",
-    description: "Reliable washing machine repair, installation and deep cleaning.",
+    description:
+      "Reliable washing machine repair, installation and deep cleaning.",
     icon: WashingMachine,
     services: [
-      { name: "Repair & Visiting Charge", price: "₹199" },
+      {
+        name: "Washing Machine Repair & Fault Diagnosis",
+        price: "Available",
+        available: true,
+      },
+      { name: "Visiting Charge", price: "₹199" },
       { name: "Installation", price: "₹450" },
       { name: "Deep Clean Service", price: "₹500" },
     ],
@@ -99,35 +126,34 @@ const appliances: Appliance[] = [
     number: "04",
     name: "Refrigerator",
     shortName: "Fridge",
-    description: "Professional refrigerator cleaning for single-door and double-door models.",
+    description:
+      "Professional refrigerator repair and cleaning for single-door and double-door models.",
     icon: Refrigerator,
     services: [
+      {
+        name: "Refrigerator Repair & Fault Diagnosis",
+        price: "Available",
+        available: true,
+      },
       { name: "Single Door Cleaning", price: "₹350" },
       { name: "Double Door Cleaning", price: "₹450" },
     ],
   },
   {
-    id: "kitchen-chimney",
-    number: "05",
-    name: "Kitchen Chimney",
-    shortName: "Chimney",
-    description: "Keep your kitchen chimney clean with regular and deep cleaning services.",
-    icon: CookingPot,
-    services: [
-      { name: "Repair Visiting Charge", price: "₹199" },
-      { name: "Regular Clean", price: "₹350" },
-      { name: "Deep Clean", price: "₹950" },
-    ],
-  },
-  {
     id: "geyser",
-    number: "06",
+    number: "05",
     name: "Geyser / Water Heater",
     shortName: "Geyser",
-    description: "Water heater inspection, repair checking and deep cleaning services.",
+    description:
+      "Water heater repair, inspection and deep cleaning services.",
     icon: Droplets,
     services: [
-      { name: "Repair Check & Visiting Charge", price: "₹199" },
+      {
+        name: "Geyser Repair & Fault Diagnosis",
+        price: "Available",
+        available: true,
+      },
+      { name: "Visiting Charge", price: "₹199" },
       { name: "Deep Clean", price: "₹460" },
     ],
   },
@@ -434,7 +460,8 @@ export default function ServicePriceCatalog() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 310px), 1fr))",
+            gridTemplateColumns:
+              "repeat(auto-fit, minmax(min(100%, 310px), 1fr))",
             gap: 19,
             alignItems: "stretch",
           }}

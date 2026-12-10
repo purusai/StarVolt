@@ -272,9 +272,9 @@ export default function PublicLayout() {
                 Services
               </Link>
 
-              <Link to="/#why-us" style={navLink}>
-                Why StarVolt
-              </Link>
+              <a href="/#why-us" style={navLink}>
+                 Why StarVolt
+              </a>
 
               <Link
                 to="/request-service"
@@ -393,24 +393,26 @@ export default function PublicLayout() {
                 gap: 7,
               }}
             >
-              {mobileNavItems.map((item) => (
-                <Link
-                  key={item.label}
-                  to={item.to}
-                  onClick={closeMenu}
-                  style={{
-                    ...navLink,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    padding: "13px 3px",
-                    borderBottom: "1px solid #ffffff12",
-                  }}
-                >
-                  {item.label}
-                  <ArrowUpRight size={15} color="#777777" />
-                </Link>
-              ))}
+              
+{mobileNavItems.map((item) => (
+  <a
+    key={item.label}
+    href={item.to}
+    onClick={closeMenu}
+    style={{
+      ...navLink,
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "space-between",
+      padding: "13px 3px",
+      borderBottom: "1px solid #ffffff12",
+    }}
+  >
+    {item.label}
+    <ArrowUpRight size={15} color="#777777" />
+  </a>
+))}
+
 
               <Link
                 to="/request-service"
@@ -539,9 +541,9 @@ export default function PublicLayout() {
                 Request a service
               </Link>
 
-              <Link to="/login" style={footerLink}>
+              {/* <Link to="/login" style={footerLink}>
                 Staff login
-              </Link>
+              </Link> */}
             </div>
           </div>
 
@@ -569,10 +571,9 @@ export default function PublicLayout() {
             >
               {[
                 "Air conditioner",
-                "Television",
+                "LED / LCD & Smart TV",
                 "Washing machine",
                 "Refrigerator",
-                "Kitchen chimney",
                 "Geyser / water heater",
               ].map((service) => (
                 <Link

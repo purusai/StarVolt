@@ -26,6 +26,8 @@ import {
   Image as ImageIcon,
 } from "lucide-react";
 
+import Speciality from "./Speciality";
+
 import ServicePriceCatalog from "./Services";
 
 /* =========================================================
@@ -133,7 +135,7 @@ const services = [
   },
   {
     id: "television",
-    name: "Television",
+    name: "LED / LCD & Smart TV",
     detail:
       "TV installation, uninstallation, checking and diagnostics.",
     icon: Tv,
@@ -155,14 +157,14 @@ const services = [
     icon: Refrigerator,
     number: "04",
   },
-  {
-    id: "kitchen-chimney",
-    name: "Kitchen Chimney",
-    detail:
-      "Regular cleaning, deep cleaning and repair assistance.",
-    icon: CookingPot,
-    number: "05",
-  },
+  // {
+  //   id: "kitchen-chimney",
+  //   name: "Kitchen Chimney",
+  //   detail:
+  //     "Regular cleaning, deep cleaning and repair assistance.",
+  //   icon: CookingPot,
+  //   number: "05",
+  // },
   {
     id: "geyser",
     name: "Geyser / Water Heater",
@@ -200,20 +202,20 @@ const testimonials = [
   },
   {
     id: "review-04",
-    appliance: "Television",
+    appliance: "Smart TV",
     service: "TV inspection",
     image: "/tv.jpg",
     review:
       "A convenient way to request appliance support. The communication throughout the process was helpful.",
   },
-  {
-    id: "review-05",
-    appliance: "Kitchen Chimney",
-    service: "Chimney cleaning",
-    image: "",
-    review:
-      "The service request process was easy to follow. I appreciated the clear communication.",
-  },
+  // {
+  //   id: "review-05",
+  //   appliance: "Kitchen Chimney",
+  //   service: "Chimney cleaning",
+  //   image: "",
+  //   review:
+  //     "The service request process was easy to follow. I appreciated the clear communication.",
+  // },
   {
     id: "review-06",
     appliance: "Geyser",
@@ -248,7 +250,7 @@ const testimonials = [
   },
   {
     id: "review-10",
-    appliance: "Television",
+    appliance: "LED",
     service: "TV installation support",
     image: "/tv.jpg",
     review:
@@ -768,14 +770,21 @@ export default function Home() {
             }}
           >
             <span>AIR CONDITIONERS</span>
-            <span>TELEVISIONS</span>
+            <span>LED / LCD & Smart TV</span>
             <span>WASHING MACHINES</span>
             <span>REFRIGERATORS</span>
-            <span>CHIMNEYS</span>
             <span>GEYSERS</span>
           </div>
         </div>
       </section>
+
+
+       {/* =====================================================
+          SPECIALITY / ACHIEVEMENTS
+       ===================================================== */}
+
+      <Speciality />
+        
 
       {/* =====================================================
           SERVICE OVERVIEW
@@ -1099,7 +1108,7 @@ export default function Home() {
                       {item.service}
                     </span>
 
-                    <span
+                    {/* <span
                       style={{
                         fontSize: 9,
                         color: "#888888",
@@ -1107,7 +1116,7 @@ export default function Home() {
                       }}
                     >
                       SAMPLE
-                    </span>
+                    </span> */}
                   </div>
 
                   <p
@@ -1157,7 +1166,7 @@ export default function Home() {
                           color: theme.black,
                         }}
                       >
-                        Sample customer
+                        {/* Sample customer */}
                       </div>
 
                       <div
@@ -1167,7 +1176,7 @@ export default function Home() {
                           marginTop: 3,
                         }}
                       >
-                        Example feedback
+                        feedback
                       </div>
                     </div>
                   </div>
